@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380" role="img" aria-labelledby="title desc" data-fonts="forest voice mono mono-medium">
+  <title id="title">Ciby.dev, live</title>
+  <desc id="desc">A pinned paper card on a woodland board. Ciby.dev: a little corner of the internet, in four hand-drawn worlds: Deep, Forest, Space and Archive.</desc>
+  <!-- World 02 · Forest. Paper, pin, sprig and mushroom are Ciby.dev's Forest drawings (Decorations.jsx). -->
+  <style>
+    /*FONTS*/
+    .mono{font-family:'Ciby Mono',ui-monospace,monospace;font-size:11.5px;letter-spacing:.26em;fill:#75806a}
+    .chip{font-family:'Ciby Mono Medium',ui-monospace,monospace;font-size:12px;letter-spacing:.16em;fill:#4f6a3c}
+    .title{font-family:'Ciby Forest',Georgia,serif;font-size:66px;letter-spacing:-.02em;fill:#2e3a2b}
+    .voice{font-family:'Ciby Voice',Georgia,serif;font-style:italic;font-size:21px;fill:#5f6b55}
+    .swatch{font-family:'Ciby Voice',Georgia,serif;font-style:italic;font-size:15px;fill:#55614c}
+    .sway{transform-box:fill-box;transform-origin:8% 95%;animation:sway 7s ease-in-out infinite alternate}
+    @keyframes sway{from{transform:rotate(-2.5deg)}to{transform:rotate(2deg)}}
+    .fly{animation:glow 4.5s ease-in-out infinite}
+    .fly.b{animation-delay:-1.5s}.fly.c{animation-delay:-3s}
+    @keyframes glow{0%,100%{opacity:.15}50%{opacity:.9}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}.fly{opacity:.6}}
+  </style>
+  <defs>
+    <linearGradient id="board" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e4636"/><stop offset="1" stop-color="#22362a"/></linearGradient>
+    <clipPath id="frame"><rect width="600" height="380" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="600" height="380" fill="url(#board)"/>
+    <path d="M0 322Q150 286 300 316T600 296V380H0Z" fill="#37553f"/>
+    <path d="M0 352Q200 326 380 346T600 336V380H0Z" fill="#41644a"/>
+
+    <g transform="translate(436 22) scale(1.08)"><g class="sway">
+      <path d="M17 130Q54 85 125 15M48 94 42 40M73 65 118 69" stroke="#527047" stroke-width="5" stroke-linecap="round" fill="none"/>
+      <g transform="translate(37 95) rotate(-45)"><path d="M0 5C-27 0-25-28-16-34 4-28 12-9 0 5Z" fill="#65824a"/><path d="m0 2-14-27" stroke="#cfcb88" stroke-width="1.5" opacity=".6"/></g>
+      <g transform="translate(55 76) rotate(20)"><path d="M0 5C-27 0-25-28-16-34 4-28 12-9 0 5Z" fill="#8b9b55"/><path d="m0 2-14-27" stroke="#cfcb88" stroke-width="1.5" opacity=".6"/></g>
+      <g transform="translate(72 59) rotate(-35)"><path d="M0 5C-27 0-25-28-16-34 4-28 12-9 0 5Z" fill="#a4b16d"/><path d="m0 2-14-27" stroke="#cfcb88" stroke-width="1.5" opacity=".6"/></g>
+      <g transform="translate(92 40) rotate(25)"><path d="M0 5C-27 0-25-28-16-34 4-28 12-9 0 5Z" fill="#65824a"/><path d="m0 2-14-27" stroke="#cfcb88" stroke-width="1.5" opacity=".6"/></g>
+      <g transform="translate(112 21) rotate(-20)"><path d="M0 5C-27 0-25-28-16-34 4-28 12-9 0 5Z" fill="#8b9b55"/><path d="m0 2-14-27" stroke="#cfcb88" stroke-width="1.5" opacity=".6"/></g>
+      <g transform="translate(42 61) rotate(-20)"><path d="M0 5C-27 0-25-28-16-34 4-28 12-9 0 5Z" fill="#a4b16d"/><path d="m0 2-14-27" stroke="#cfcb88" stroke-width="1.5" opacity=".6"/></g>
+      <g transform="translate(94 67) rotate(80)"><path d="M0 5C-27 0-25-28-16-34 4-28 12-9 0 5Z" fill="#65824a"/><path d="m0 2-14-27" stroke="#cfcb88" stroke-width="1.5" opacity=".6"/></g>
+      <g transform="translate(32 54)"><g fill="#f2dcc0"><ellipse cy="-7" rx="5" ry="8"/><ellipse cy="-7" rx="5" ry="8" transform="rotate(72)"/><ellipse cy="-7" rx="5" ry="8" transform="rotate(144)"/><ellipse cy="-7" rx="5" ry="8" transform="rotate(216)"/><ellipse cy="-7" rx="5" ry="8" transform="rotate(288)"/></g><circle r="4" fill="#d7aa50"/></g>
+      <g transform="translate(104 72)"><g fill="#e8ab9f"><ellipse cy="-7" rx="5" ry="8"/><ellipse cy="-7" rx="5" ry="8" transform="rotate(72)"/><ellipse cy="-7" rx="5" ry="8" transform="rotate(144)"/><ellipse cy="-7" rx="5" ry="8" transform="rotate(216)"/><ellipse cy="-7" rx="5" ry="8" transform="rotate(288)"/></g><circle r="4" fill="#d7aa50"/></g>
+      <g transform="translate(117 19)"><g fill="#f2dcc0"><ellipse cy="-7" rx="5" ry="8"/><ellipse cy="-7" rx="5" ry="8" transform="rotate(72)"/><ellipse cy="-7" rx="5" ry="8" transform="rotate(144)"/><ellipse cy="-7" rx="5" ry="8" transform="rotate(216)"/><ellipse cy="-7" rx="5" ry="8" transform="rotate(288)"/></g><circle r="4" fill="#d7aa50"/></g>
+    </g></g>
+
+    <g fill="#ecd98e"><circle class="fly" cx="470" cy="196" r="2.2"/><circle class="fly b" cx="540" cy="232" r="1.8"/><circle class="fly c" cx="505" cy="176" r="1.6"/></g>
+
+    <g transform="translate(470 252) scale(.92)">
+      <ellipse cx="49" cy="91" rx="36" ry="6" fill="#172b23" opacity=".25"/>
+      <path d="m42 47-6 38q15 12 27-1L57 45" fill="#e5d5aa"/>
+      <path d="m42 48-2 15 20-4-3-13" fill="#bcaa81"/>
+      <path d="M9 52Q17 9 47 10q31 0 43 42c-19 17-63 14-81 0Z" fill="#c87456"/>
+      <path d="M9 52q42 4 81 0c-19 17-63 14-81 0Z" fill="#a95440"/>
+      <g fill="#f0dfb9"><ellipse cx="32" cy="31" rx="7" ry="4.5"/><ellipse cx="62" cy="24" rx="6" ry="3.9"/><ellipse cx="71" cy="43" rx="8" ry="5.2"/><ellipse cx="21" cy="46" rx="4" ry="2.6"/><ellipse cx="49" cy="47" rx="5" ry="3.3"/></g>
+    </g>
+  </g>
+
+  <!-- the pinned card -->
+  <g transform="rotate(-1.4 230 190)">
+    <rect x="30" y="40" width="400" height="304" rx="5" fill="#16251c" opacity=".45"/>
+    <rect x="30" y="34" width="400" height="304" rx="5" fill="#f0e7d3"/>
+    <rect x="38" y="42" width="384" height="288" rx="3" fill="none" stroke="#d8ccb0" stroke-width=".8"/>
+    <circle cx="230" cy="48" r="6" fill="#6b8f5c"/><circle cx="228.5" cy="46.5" r="2" fill="#b9d0a4"/>
+
+    <path d="M56 70h9v9h-9Z" fill="none" stroke="#75806a" stroke-width="1.6"/><path d="M58.5 72.5h4v4h-4Z" fill="#75806a"/>
+    <text class="mono" x="74" y="79">THE BUILDING GROUNDS</text>
+
+    <rect x="335" y="62" width="75" height="28" rx="14" fill="#e1e7cf" stroke="#b5c39a"/>
+    <circle cx="352" cy="76" r="3.5" fill="#6f9a52"/>
+    <text class="chip" x="364" y="80.5">LIVE</text>
+
+    <text class="title" x="52" y="160">Ciby<tspan fill="#c39a3c">.</tspan>dev</text>
+    <text class="voice" x="54" y="200">A little corner of the internet,</text>
+    <text class="voice" x="54" y="228">in four hand-drawn worlds.</text>
+
+    <rect x="52" y="254" width="356" height="62" rx="3" fill="#dde4cb"/>
+    <path d="M53.5 254v62" stroke="#7f9b62" stroke-width="3"/>
+    <text class="mono" x="68" y="275" style="font-size:10px">SWITCH WORLDS</text>
+    <circle cx="74" cy="296" r="7" fill="#12323f"/><text class="swatch" x="87" y="301">Deep</text>
+    <circle cx="152" cy="296" r="7" fill="#6f8f55"/><text class="swatch" x="165" y="301">Forest</text>
+    <circle cx="240" cy="296" r="7" fill="#1d2742"/><text class="swatch" x="253" y="301">Space</text>
+    <circle cx="322" cy="296" r="7" fill="#f7f5ee" stroke="#9aa1a0"/><text class="swatch" x="335" y="301">Archive</text>
+  </g>
+
+  <rect x=".5" y=".5" width="599" height="379" rx="19.5" fill="none" stroke="#1b2b21" stroke-opacity=".6"/>
+</svg>

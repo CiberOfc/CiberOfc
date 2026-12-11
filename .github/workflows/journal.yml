@@ -1,0 +1,41 @@
+name: Release journal
+
+# Copies the newest ciby.dev release-journal titles into README.md.
+# On any fetch or data error the script exits non-zero without touching README.md,
+# so the profile keeps its last good entries.
+on:
+  schedule:
+    - cron: "23 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-journal
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Test the updater
+        run: python3 -m unittest discover -s scripts
+
+      - name: Refresh the journal block
+        run: python3 scripts/update_journal.py
+
+      - name: Commit if it changed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "Journal unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Refresh the release journal"
+          git push

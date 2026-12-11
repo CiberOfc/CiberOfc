@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CiberOfc profile preview</title>
+<link id="md" rel="stylesheet">
+<style>
+  :root{--bg:#fff;--fg:#1f2328;--muted:#59636e;--border:#d1d9e0}
+  [data-theme=dark]{--bg:#0d1117;--fg:#f0f6fc;--muted:#9198a1;--border:#3d444d}
+  body{margin:0;background:var(--bg);color:var(--fg);font:14px -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
+  .bar{height:62px;border-bottom:1px solid var(--border)}
+  .wrap{max-width:1280px;margin:0 auto;padding:24px 32px;display:flex;gap:24px}
+  aside{width:296px;flex:none}
+  .avatar{width:296px;height:296px;border-radius:50%;background:#000;border:1px solid var(--border);display:grid;place-items:center;color:#fff;font-size:120px}
+  aside h1{margin:16px 0 0;font-size:24px;font-weight:600}aside .login{font-size:20px;color:var(--muted);font-weight:300}
+  aside p{margin:12px 0}
+  main{flex:1;min-width:0}
+  .tabs{border-bottom:1px solid var(--border);height:48px;margin-bottom:16px}
+  .readme{border:1px solid var(--border);border-radius:6px;padding:24px}
+  .readme .fn{font-size:12px;color:var(--muted);margin-bottom:16px;font-family:ui-monospace,monospace}
+  .markdown-body{background:transparent!important}
+  @media (max-width:767px){.wrap{flex-direction:column;padding:16px}aside{width:auto;display:flex;gap:16px;align-items:center}.avatar{width:64px;height:64px;font-size:28px}aside h1{margin:0;font-size:20px}aside p{display:none}.readme{padding:16px}}
+</style>
+</head>
+<body>
+<div class="bar"></div>
+<div class="wrap">
+  <aside><div class="avatar">🦋</div><div><h1>Vic</h1><div class="login">CiberOfc</div><p class="bio">(bio unchanged in this preview)</p></div></aside>
+  <main><div class="tabs"></div><div class="readme"><div class="fn">CiberOfc / README.md</div><article class="markdown-body" id="body"></article></div></main>
+</div>
+<script>
+  const theme = new URLSearchParams(location.search).get("theme") || "dark";
+  document.documentElement.dataset.theme = theme;
+  document.getElementById("md").href = `https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown-${theme}.css`;
+  fetch("rendered.html?" + Date.now()).then(r => r.text()).then(html => {
+    const body = document.getElementById("body");
+    body.innerHTML = html.replaceAll('"./assets/', '"../../assets/');
+    // Stand in for GitHub's <themed-picture>: pick the source for the page theme.
+    for (const pic of body.querySelectorAll("picture")) {
+      const src = [...pic.querySelectorAll("source")].find(s => s.media.includes(theme));
+      if (src) pic.querySelector("img").src = src.srcset;
+      pic.querySelectorAll("source").forEach(s => s.remove());
+    }
+  });
+</script>
+</body>
+</html>

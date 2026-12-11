@@ -1,0 +1,20 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>asset check</title>
+<style>
+  body{margin:0;font:14px system-ui}
+  section{padding:24px}
+  .dark{background:#0d1117;color:#e6edf3}.light{background:#fff;color:#1f2328}
+  .col{max-width:880px}
+  img{display:block;margin:0 0 16px}
+  .pair img{display:inline-block;width:49%;margin:0}
+</style>
+<section class="dark"><div class="col" id="d"></div></section>
+<section class="light"><div class="col" id="l"></div></section>
+<script>
+  const q = new URLSearchParams(location.search).get("a") || "banner-deep";
+  for (const id of ["d", "l"]) for (const a of q.split(",")) {
+    const i = new Image(); i.src = "../../assets/" + a + ".svg?" + Date.now(); i.style.width = a.startsWith("world") ? "49%" : "100%";
+    i.style.display = a.startsWith("world") ? "inline-block" : "block"; document.getElementById(id).append(i);
+  }
+</script>

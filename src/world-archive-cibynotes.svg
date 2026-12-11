@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380" role="img" aria-labelledby="title desc" data-fonts="archive voice mono mono-medium">
+  <title id="title">Ciby Notes, in development</title>
+  <desc id="desc">A ruled notebook page where a curve, the shaded area under it and an integral sign are drawn by hand. Ciby Notes: a native Android notebook for handwriting and mathematics.</desc>
+  <!-- World 04 · The Archive, as a notebook page. Text baselines sit on the ruled lines (every 30px from y=98). -->
+  <style>
+    /*FONTS*/
+    .mono{font-family:'Ciby Mono',ui-monospace,monospace;font-size:11.5px;letter-spacing:.26em;fill:#626b6d}
+    .chip{font-family:'Ciby Mono Medium',ui-monospace,monospace;font-size:12px;letter-spacing:.16em;fill:#7a6230}
+    .title{font-family:'Ciby Archive',Georgia,serif;font-size:66px;letter-spacing:-.025em;fill:#2c3334}
+    .voice{font-family:'Ciby Voice',Georgia,serif;font-style:italic;font-size:21px;fill:#596365}
+    .hand{font-family:'Ciby Voice',Georgia,serif;font-style:italic;font-size:21px;fill:#34525c}
+    .pen{fill:none;stroke:#34525c;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:0;animation:pen 2.4s cubic-bezier(.5,.1,.3,1) .4s backwards}
+    .pen.b{animation-duration:1s;animation-delay:2.6s}
+    @keyframes pen{from{stroke-dashoffset:1}}
+    .after{animation:appear 1.2s ease 2.2s backwards}
+    .after.b{animation-delay:3.4s}
+    @keyframes appear{from{opacity:0}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="600" height="380" rx="20"/></clipPath>
+    <clipPath id="under"><path d="M356 334C392 334 410 262 452 262S512 318 562 296V340H356Z"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="600" height="380" fill="#f6f4ed"/>
+    <g stroke="#9fb4c3" stroke-width=".8" opacity=".55">
+      <path d="M0 98H600M0 128H600M0 158H600M0 188H600M0 218H600M0 248H600M0 278H600M0 308H600M0 338H600M0 368H600"/>
+    </g>
+    <path d="M24 0V380" stroke="#d3a196" stroke-width="1" opacity=".7"/>
+  </g>
+  <rect x=".5" y=".5" width="599" height="379" rx="19.5" fill="none" stroke="#d6d3c8"/>
+
+  <path d="M40 66h9v9h-9Z" fill="none" stroke="#626b6d" stroke-width="1.2"/>
+  <text class="mono" x="58" y="75">PROJECT INDEX</text>
+
+  <rect x="394" y="54" width="166" height="28" rx="14" fill="#f3ead5" stroke="#cdb98a"/>
+  <circle cx="411" cy="68" r="3.5" fill="#c39a3e"/>
+  <text class="chip" x="423" y="72.5">IN DEVELOPMENT</text>
+
+  <text class="title" x="36" y="158">Ciby Notes</text>
+  <text class="voice" x="40" y="188">A native Android notebook for</text>
+  <text class="voice" x="40" y="218">handwriting and mathematics.</text>
+
+  <!-- the sum written on the page -->
+  <g fill="none" stroke="#6f7b7d" stroke-width="1.2" stroke-linecap="round">
+    <path d="M352 338H568m-6-4 6 4-6 4"/>
+    <path d="M356 342V244m-4 6 4-6 4 6"/>
+  </g>
+  <g clip-path="url(#under)" class="after">
+    <g stroke="#7f9da6" stroke-width="1.1" opacity=".75">
+      <path d="M414 340V250M421 340V250M428 340V250M435 340V250M442 340V250M449 340V250M456 340V250M463 340V250M470 340V250M477 340V250M484 340V250M491 340V250M498 340V250"/>
+    </g>
+    <path d="M410 340V250M502 340V250" stroke="#34525c" stroke-width="1" stroke-dasharray="3 4"/>
+  </g>
+  <path class="pen" pathLength="1" d="M356 334C392 334 410 262 452 262S512 318 562 296"/>
+  <path class="pen b" pathLength="1" d="M484 270c3 3 7 1 8-5l4-24c1-6 5-8 8-5"/>
+  <text class="hand after b" x="508" y="263">f(x) dx</text>
+  <text class="mono after" x="404" y="358" style="font-size:9px">a</text>
+  <text class="mono after" x="497" y="358" style="font-size:9px">b</text>
+
+  <g stroke="#a3a8a6" stroke-width="1" fill="none"><path d="M560 352h18M569 343v18"/></g>
+</svg>

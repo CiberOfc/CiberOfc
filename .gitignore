@@ -1,0 +1,5 @@
+tools/preview/rendered.html
+__pycache__/
+*.pyc
+.venv/
+tools/preview/standalone.html

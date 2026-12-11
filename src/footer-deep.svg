@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200" role="img" aria-labelledby="title desc" data-fonts="voice mono">
+  <title id="title">made room for the little things</title>
+  <desc id="desc">Ciby.dev's sleeping cat curled on a thin line, with the words "made room for the little things" and the four worlds: Deep, Forest, Space and The Archive, on ciby.dev.</desc>
+  <!-- Footer for GitHub dark themes. Transparent background on purpose: it sits on the page, not in a box. The cat is Ciby.dev's Forest cat (Decorations.jsx). -->
+  <style>
+    /*FONTS*/
+    .voice{font-family:'Ciby Voice',Georgia,serif;font-style:italic;font-size:26px;fill:#b3c4c4}
+    .mono{font-family:'Ciby Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.3em;fill:#6f8f94}
+    .z{font-family:'Ciby Voice',Georgia,serif;font-style:italic;fill:#9fb9b9;opacity:0;animation:z 6s ease-out infinite}
+    .z.b{animation-delay:2s}.z.c{animation-delay:4s}
+    @keyframes z{0%{transform:translate(0,0);opacity:0}20%{opacity:.8}100%{transform:translate(18px,-34px);opacity:0}}
+    .breathe{transform-box:fill-box;transform-origin:50% 100%;animation:breathe 4.5s ease-in-out infinite}
+    @keyframes breathe{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.025)}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}.z{opacity:.6}.z.b,.z.c{opacity:0}}
+  </style>
+  <path d="M64 104H520M680 104H1136" stroke="#30363d"/>
+  <path d="M520 104H680" stroke="#30363d" stroke-dasharray="2 5"/>
+  <g transform="translate(530 22)"><g class="breathe">
+    <path d="M27 66C0 71 9 33 23 40" fill="none" stroke="#eee1c6" stroke-width="16" stroke-linecap="round"/>
+    <path d="M28 74C14 55 39 34 70 39c7-17 34-25 46-6l10 32q-26 27-98 9Z" fill="#eedfc0" stroke="#f8f0dd" stroke-width="5"/>
+    <path d="m80 35 1-23 19 16m8 0 16-16-1 31" fill="#eedfc0" stroke="#f8f0dd" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M80 49q6 7 12 0m12-1q6 7 12-1" fill="none" stroke="#665748" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="m96 55 6-1-2 5" fill="#bb8275"/>
+    <path d="m44 44 2 13m11-16 3 11m-30 2 4 8" stroke="#baa482" stroke-width="6" stroke-linecap="round"/>
+    <path d="m66 70 19 3" stroke="#baa482" stroke-width="2" stroke-linecap="round"/>
+  </g></g>
+  <text class="z" x="660" y="40" style="font-size:16px">z</text>
+  <text class="z b" x="660" y="40" style="font-size:13px">z</text>
+  <text class="z c" x="660" y="40" style="font-size:11px">z</text>
+  <text class="voice" x="600" y="152" text-anchor="middle">made room for the little things</text>
+  <text class="mono" x="600" y="186" text-anchor="middle">DEEP · FOREST · SPACE · THE ARCHIVE — CIBY.DEV</text>
+</svg>
