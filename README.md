@@ -49,9 +49,9 @@ Also on the workbench, all on ciby.dev: **Ciby Industries**, an automation game 
 ### From the release journal
 
 <!-- journal:start -->
+- <code>13 Dec 2026</code>&nbsp; working with me update c:
+- <code>13 Dec 2026</code>&nbsp; new projects added c:
 - <code>10 Dec 2026</code>&nbsp; Fixed images c:
-- <code>16 Nov 2026</code>&nbsp; New project added on the 3D models
-- <code>24 Oct 2026</code>&nbsp; Categories For the "Ouside Of Roblox"
 <!-- journal:end -->
 
 <sub>Updated from [ciby.dev](https://ciby.dev) by a small daily workflow.</sub>
